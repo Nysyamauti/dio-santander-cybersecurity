@@ -2,5 +2,13 @@
 
 .venv/
 venv/
+__pycache__/
 
+# Encrypted files and sensitive data
+*.key
+*.log
 
+# Ignore compiled files
+02-malware-python/malware/test-files/*
+!02-malware-python/malware/test-files/.gitkeep
+02-malware-python/malware/READ_ME.txt
