@@ -1,0 +1,6 @@
+// Ignore virtual environment directories in the project.
+
+.venv/
+venv/
+
+
