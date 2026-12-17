@@ -12,3 +12,6 @@ __pycache__/
 02-malware-python/malware/test-files/*
 !02-malware-python/malware/test-files/.gitkeep
 02-malware-python/malware/READ_ME.txt
+
+# Ignore log.txt
+log.txt
